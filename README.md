@@ -15,7 +15,7 @@
 <a href="https://github.com/Melroy25">
   <img src="https://img.shields.io/badge/GitHub-Melroy25-0D1117?style=for-the-badge&logo=github&logoColor=00D4FF" />
 </a>
-<a href="https://www.linkedin.com/in/melroyalmeida25">
+<a href="https://www.linkedin.com/in/melroy25">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="https://www.instagram.com/melroy_almeida_">
@@ -36,16 +36,16 @@
 <tr>
 <td width="58%" valign="top">
 
-Hey! I'm **Melroy Luvis Almeida**, a Computer Science Engineering student passionate about technology, innovation, and engineering products that make an impact.
+I am **Melroy Luvis Almeida**, a Computer Science undergraduate and software engineer who builds AI-powered applications: systems that don't just answer questions, but use tools, follow steps and get work done.
 
-I thrive on turning ambitious concepts into scalable, real-world applications across AI, Full-Stack Web, Mobile, and Embedded IoT systems.
+I work across the whole product, from the first idea and architecture to the interface, backend and deployment. I like problems where the answer isn't obvious, and I learn best by building, testing and improving.
 
-- 🎓 **Education:** Computer Science Engineering Student
-- 💻 **Core Focus:** Full-Stack Software & Mobile Application Development
-- 🤖 **Intelligence:** Artificial Intelligence, Machine Learning & Computer Vision
-- 🔌 **Hardware & Edge:** ESP32, IoT Sensors & Smart Automation
-- ☁️ **Infrastructure:** Cloud Architecture, DevOps & Scalable Backend Systems
-- 🏆 **Community:** Hackathon Participant & Tech Community Contributor
+### What I focus on
+
+- LLM applications and autonomous workflows
+- Full-stack web development
+- Mobile app development
+- Serverless and edge computing
 
 </td>
 <td width="42%" align="center" valign="middle">
@@ -63,6 +63,20 @@ I thrive on turning ambitious concepts into scalable, real-world applications ac
 </td>
 </tr>
 </table>
+
+### Tech
+
+- **AI:** Gemini API, Vertex AI, Prompt Engineering, Streamlit, OpenCV
+- **Languages:** Python, Java, TypeScript, C++, SQL
+- **Web & Mobile:** React, Next.js, React Native, Expo, Tailwind CSS
+- **Cloud & Backend:** Google Cloud, Cloudflare Workers, Firestore, REST APIs, Vercel
+- **Tools:** Linux, Git, GitHub, Vite
+
+### Beyond code
+
+I lead student communities and organise technical events, which has taught me to plan, communicate clearly and deliver with a team.
+
+I'm open to software engineering and AI roles where I can build products people use.
 
 <br/>
 
@@ -353,7 +367,7 @@ I'm always excited to meet developers, exchange ideas, collaborate on interestin
 <a href="https://github.com/Melroy25">
   <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=00D4FF" />
 </a>
-<a href="https://www.linkedin.com/in/melroyalmeida25">
+<a href="https://www.linkedin.com/in/melroy25">
   <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="https://www.instagram.com/melroy_almeida_">
