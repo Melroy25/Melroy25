@@ -1,46 +1,27 @@
-<!-- ========================================================= -->
-<!--                  MELROY ALMEIDA | PROFILE                 -->
-<!-- ========================================================= -->
-
 <div align="center">
 
-<!-- ANIMATED INTRO -->
-<a href="https://github.com/Melroy25">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=900&color=00D4FF&center=true&vCenter=true&width=850&height=45&lines=Full-Stack+Developer+%7C+AI+Explorer;Building+Ideas+Into+Real-World+Solutions;Exploring+AI%2C+ML+%26+Computer+Vision;Web+%7C+Mobile+%7C+IoT+%7C+Cloud;Always+Learning.+Always+Building." alt="Animated introduction" />
-</a>
+<img src="assets/header.svg" width="100%" alt="Melroy Almeida: LLM applications and autonomous workflows, full-stack web, mobile apps, serverless and edge computing" />
 
-<br/>
+<br/><br/>
 
-<!-- SOCIAL LINKS -->
-<a href="https://github.com/Melroy25">
-  <img src="https://img.shields.io/badge/GitHub-Melroy25-0D1117?style=for-the-badge&logo=github&logoColor=00D4FF" />
-</a>
-<a href="https://www.linkedin.com/in/melroy25">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://www.instagram.com/melroy_almeida_">
-  <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
-<a href="mailto:melroyalmeida6@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+<a href="https://melroyalmeida.vercel.app"><img src="https://img.shields.io/badge/Portfolio-39D353?style=for-the-badge" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/melroy25"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/melroy_almeida_"><img src="https://img.shields.io/badge/Instagram-161B22?style=for-the-badge" alt="Instagram" /></a>
+<a href="mailto:melroyalmeida6@gmail.com"><img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge" alt="Email" /></a>
 
 </div>
 
-<br/>
-
-
 ## About Me
 
-<table border="0">
+<table>
 <tr>
-<td width="58%" valign="top">
+<td width="60%" valign="top">
 
 I am **Melroy Luvis Almeida**, a Computer Science undergraduate and software engineer who builds AI-powered applications: systems that don't just answer questions, but use tools, follow steps and get work done.
 
 I work across the whole product, from the first idea and architecture to the interface, backend and deployment. I like problems where the answer isn't obvious, and I learn best by building, testing and improving.
 
-### What I focus on
+**What I focus on**
 
 - LLM applications and autonomous workflows
 - Full-stack web development
@@ -48,344 +29,153 @@ I work across the whole product, from the first idea and architecture to the int
 - Serverless and edge computing
 
 </td>
-<td width="42%" align="center" valign="middle">
+<td width="40%" align="center" valign="middle">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=13&duration=1500&pause=500&color=39FF14&center=true&vCenter=true&width=300&height=35&lines=01001101+01000101+01010110;ACCESSING+DEVELOPER_PROFILE...;IDENTITY_VERIFIED+%E2%9C%93;ME_VS_ME+%2F%2F+SYSTEM_ACTIVE" />
+<img width="300" src="image1.jpg" alt="Me vs Me: a coder at a desk, drawn in green on black" />
 
-<br/>
-
-<img width="290" src="image1.jpg" alt="Me vs Me - Melroy Almeida" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/STATUS-ALWAYS_BUILDING-39FF14?style=for-the-badge&labelColor=0D1117" />
+**Me vs Me**<br/>
+<sub>The only competition that matters is who I was yesterday.</sub>
 
 </td>
 </tr>
 </table>
 
-### Tech
-
-- **AI:** Gemini API, Vertex AI, Prompt Engineering, Streamlit, OpenCV
-- **Languages:** Python, Java, TypeScript, C++, SQL
-- **Web & Mobile:** React, Next.js, React Native, Expo, Tailwind CSS
-- **Cloud & Backend:** Google Cloud, Cloudflare Workers, Firestore, REST APIs, Vercel
-- **Tools:** Linux, Git, GitHub, Vite
-
-### Beyond code
-
-I lead student communities and organise technical events, which has taught me to plan, communicate clearly and deliver with a team.
+**Beyond code:** I lead student communities and organise technical events, which has taught me to plan, communicate clearly and deliver with a team.
 
 I'm open to software engineering and AI roles where I can build products people use.
 
 <br/>
 
 <div align="center">
-<!-- ANIMATED DIVIDER -->
-<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" />
-
-<!-- ========================================================= -->
-<!--                    SYSTEM INITIALIZATION                  -->
-<!-- ========================================================= -->
-
-<h2 align="center">⌨️ SYSTEM INITIALIZATION</h2>
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=1800&pause=600&color=39FF14&center=true&vCenter=true&width=650&height=30&lines=%3E+Initializing+developer+environment...;%3E+Loading+curiosity.exe...;%3E+Connecting+to+innovation...;%3E+Loading+problem_solving.dll...;%3E+SYSTEM+ONLINE+%E2%9C%93;%3E+WELCOME+TO+MY+DIGITAL+SPACE." alt="System boot sequence" />
-
-</div>
-
-```yaml
-developer:
-  name: "Melroy Luvis Almeida"
-  role: "Computer Science Engineering Student & Full-Stack / AI Developer"
-  education: "St Joseph Engineering College, Mangaluru"
-  focus:
-    - AI & Computer Vision
-    - Full-Stack Web Development
-    - Flutter & Mobile Development
-    - IoT & Embedded Systems
-    - Cloud & Backend Technologies
-
-  mindset: "Me vs Me — Outbuilding yesterday's version of myself."
-  status: "Open to Hackathons, Collaborations & Exciting Projects"
-
-  philosophy: "Never stop experimenting. Every failure is just another version of progress."
-```
-
-<!-- ========================================================= -->
-<!--                         ABOUT ME                           -->
-<!-- ========================================================= -->
-
-### MY PHILOSOPHY
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3500&pause=1200&color=00D4FF&center=true&vCenter=true&width=800&height=45&lines=%22Never+stop+experimenting.+Every+failure+is+just+another+version+of+progress.%22" />
-
-**ME vs ME — The only competition that matters is who I was yesterday.**
-
+<img src="assets/terminal.svg" width="88%" alt="Terminal: Computer Science undergraduate at St Joseph Engineering College, Mangaluru. Focus: AI agents, full-stack web, mobile apps, IoT, cloud. Never stop experimenting. Every failure is just another version of progress. Open to hackathons, collaborations and new projects." />
 </div>
 
 <br/>
 
-<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" />
-
-<!-- ========================================================= -->
-<!--                      WHAT I EXPLORE                        -->
-<!-- ========================================================= -->
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## What I'm Exploring
 
-<table width="100%">
+<table>
 <tr>
-<td width="33%" align="center" valign="top">
+<td width="33%" valign="top">
 
-### Web Architecture
+**AI, ML & Vision**
 
-<img src="https://img.shields.io/badge/FULL--STACK-00D4FF?style=flat-square&labelColor=0D1117" />
-
-<img src="https://img.shields.io/badge/REST_APIs-5B4BDB?style=flat-square&labelColor=0D1117" />
-
-<p><sub>Modern React / Next.js frontends paired with scalable Node.js & NestJS backend architectures.</sub></p>
+<sub>Generative AI integrations, computer vision pipelines and neural networks with PyTorch and OpenCV.</sub>
 
 </td>
-<td width="33%" align="center" valign="top">
+<td width="33%" valign="top">
 
-### AI, ML & Vision
+**Web Architecture**
 
-<img src="https://img.shields.io/badge/DEEP_LEARNING-FF6F00?style=flat-square&labelColor=0D1117" />
-
-<img src="https://img.shields.io/badge/GENERATIVE_AI-00E676?style=flat-square&labelColor=0D1117" />
-
-<p><sub>Computer Vision pipelines, neural networks, and Generative AI integrations using PyTorch & OpenCV.</sub></p>
+<sub>React and Next.js frontends paired with Node.js and NestJS backends and REST APIs.</sub>
 
 </td>
-<td width="33%" align="center" valign="top">
+<td width="33%" valign="top">
 
-### Cross-Platform Apps
+**Mobile Apps**
 
-<img src="https://img.shields.io/badge/FLUTTER-02569B?style=flat-square&labelColor=0D1117" />
-
-<img src="https://img.shields.io/badge/KOTLIN-7F52FF?style=flat-square&labelColor=0D1117" />
-
-<p><sub>Fluid, native-performance mobile experiences built with Flutter, Dart, and Kotlin.</sub></p>
+<sub>Native and cross-platform apps with Kotlin, React Native and Flutter.</sub>
 
 </td>
 </tr>
-
 <tr>
-<td width="33%" align="center" valign="top">
+<td width="33%" valign="top">
 
-### IoT & Edge
+**IoT & Edge**
 
-<img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&labelColor=0D1117" />
-
-<img src="https://img.shields.io/badge/AUTOMATION-00D4FF?style=flat-square&labelColor=0D1117" />
-
-<p><sub>Bridging hardware and software through smart microcontroller systems and real-time telemetry.</sub></p>
+<sub>ESP32 systems that connect hardware and software with real-time sensor data.</sub>
 
 </td>
-<td width="33%" align="center" valign="top">
+<td width="33%" valign="top">
 
-### Cloud & BaaS
+**Cloud & Serverless**
 
-<img src="https://img.shields.io/badge/GCP-4285F4?style=flat-square&labelColor=0D1117" />
-
-<img src="https://img.shields.io/badge/FIREBASE-FFCA28?style=flat-square&labelColor=0D1117" />
-
-<p><sub>Cloud-native deployments, serverless databases, and instant edge hosting on Vercel & GCP.</sub></p>
+<sub>Google Cloud, Firebase, Cloudflare Workers and edge hosting on Vercel.</sub>
 
 </td>
-<td width="33%" align="center" valign="top">
+<td width="33%" valign="top">
 
-### Core Engineering
+**Core Engineering**
 
-<img src="https://img.shields.io/badge/SYSTEM_DESIGN-BD93F9?style=flat-square&labelColor=0D1117" />
-
-<img src="https://img.shields.io/badge/DSA-39FF14?style=flat-square&labelColor=0D1117" />
-
-<p><sub>Algorithmic problem solving, clean code architecture, and production-grade software design.</sub></p>
+<sub>Data structures, algorithms, system design and clean code.</sub>
 
 </td>
 </tr>
 </table>
 
-<br/>
+## Tech Stack
 
-<!-- ========================================================= -->
-<!--                       TECH STACK                           -->
-<!-- ========================================================= -->
-
-## Tech Stack & Tools
-
-<div align="center">
-
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts,kotlin,r&theme=dark" />
-
-### Frontend Development
-
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,threejs&theme=dark" />
-
-### Backend & Mobile Development
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,flutter,dart&theme=dark" />
-
-### Databases & Backend Services
-
-<img src="https://skillicons.dev/icons?i=firebase,mysql,mongodb,supabase,appwrite,postgres&theme=dark" />
-
-### AI, ML & Data Science
-
-<img src="https://skillicons.dev/icons?i=opencv,tensorflow,pytorch,sklearn,anaconda&theme=dark" />
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="48" width="48" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="48" width="48" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" height="48" width="48" />
-
-### Cloud, Deployment & Developer Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,linux,gcp,vercel,netlify,cloudflare,postman,npm&theme=dark" />
-
-### Design & Creative Tools
-
-<img src="https://skillicons.dev/icons?i=figma,blender,ps,ai,ae,pr,canva&theme=dark" />
-
-</div>
-
-<br/>
-
-<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" />
-
-<!-- ========================================================= -->
-<!--                      GITHUB ANALYTICS                      -->
-<!-- ========================================================= -->
-
-## GitHub Analytics & Activity
-
-<div align="center">
-
-### 📈 Development Overview
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Melroy25&theme=tokyonight" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Melroy25&theme=tokyonight" />
-
-<br/><br/>
-
-### Contribution Streak
-
-<img width="75%" src="https://streak-stats.demolab.com?user=Melroy25&theme=tokyonight&hide_border=true&background=0D1117&ring=00D4FF&fire=BD93F9&currStreakLabel=00D4FF" />
-
-<br/><br/>
-
-### Contribution Activity
-
-<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Melroy25&theme=tokyonight" />
-
-<br/><br/>
-
-### 💻 Most Productive Time
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Melroy25&theme=tokyonight&utcOffset=5.5" />
-
-<br/><br/>
-
-</div>
-
-<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" />
-
-<!-- ========================================================= -->
-<!--                       ACHIEVEMENTS                         -->
-<!-- ========================================================= -->
-
-## My GitHub Achievements
-
-<div align="center">
-
-<table width="100%">
+<table>
 <tr>
-<td align="center" width="50%">
-
-<img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="115" />
-
-### Pull Shark
-
-<sub>Merged Pull Requests into open-source & collaborative repositories.</sub>
-
-</td>
-<td align="center" width="50%">
-
-<img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="115" />
-
-### YOLO
-
-<sub>Shipped & merged a Pull Request straight to production.</sub>
-
-</td>
+<td width="24%"><b>AI & ML</b></td>
+<td width="76%"><img src="https://skillicons.dev/icons?i=opencv,tensorflow,pytorch,sklearn&theme=dark" height="42" alt="OpenCV, TensorFlow, PyTorch, scikit-learn" /><br/><sub>Gemini API, Vertex AI, Prompt Engineering, Streamlit, NumPy, pandas, Matplotlib</sub></td>
+</tr>
+<tr>
+<td><b>Languages</b></td>
+<td width="76%"><img src="https://skillicons.dev/icons?i=python,java,ts,js,kotlin,cpp,c,dart,r&theme=dark" height="42" alt="Python, Java, TypeScript, JavaScript, Kotlin, C++, C, Dart, R" /><br/><sub>and SQL</sub></td>
+</tr>
+<tr>
+<td><b>Web & Mobile</b></td>
+<td width="76%"><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,threejs,html,css,flutter&theme=dark" height="42" alt="React, Next.js, Tailwind CSS, Three.js, HTML, CSS, Flutter" /><br/><sub>React Native, Expo</sub></td>
+</tr>
+<tr>
+<td><b>Cloud & Backend</b></td>
+<td width="76%"><img src="https://skillicons.dev/icons?i=gcp,cloudflare,vercel,netlify,nodejs,express,nestjs&theme=dark" height="42" alt="Google Cloud, Cloudflare, Vercel, Netlify, Node.js, Express, NestJS" /><br/><sub>Cloudflare Workers, REST APIs</sub></td>
+</tr>
+<tr>
+<td><b>Databases</b></td>
+<td width="76%"><img src="https://skillicons.dev/icons?i=firebase,supabase,appwrite,postgres,mysql,mongodb&theme=dark" height="42" alt="Firebase, Supabase, Appwrite, PostgreSQL, MySQL, MongoDB" /><br/><sub>Firestore</sub></td>
+</tr>
+<tr>
+<td><b>Tools</b></td>
+<td width="76%"><img src="https://skillicons.dev/icons?i=linux,git,github,vite,postman,npm,anaconda&theme=dark" height="42" alt="Linux, Git, GitHub, Vite, Postman, npm, Anaconda" /></td>
+</tr>
+<tr>
+<td><b>Design</b></td>
+<td width="76%"><img src="https://skillicons.dev/icons?i=figma,blender,ps,ai,ae,pr&theme=dark" height="42" alt="Figma, Blender, Photoshop, Illustrator, After Effects, Premiere Pro" /><br/><sub>Canva</sub></td>
 </tr>
 </table>
 
-<br/>
+<img src="assets/divider.svg" width="100%" alt="" />
 
-**More milestones. More contributions. More achievements to unlock! 🚀**
-
-</div>
-
-<br/>
-
-<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" />
-
-<!-- ========================================================= -->
-<!--                     DEVELOPER QUOTE                        -->
-<!-- ========================================================= -->
-
-## Developer Quote
+## GitHub Activity
 
 <div align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-
-</div>
-
-<br/>
-
-<!-- ========================================================= -->
-<!--                       CONNECT WITH ME                      -->
-<!-- ========================================================= -->
-
-## Let's Connect!
-
-<div align="center">
-
-I'm always excited to meet developers, exchange ideas, collaborate on interesting projects, and explore new technologies.
-
-### Got an interesting idea? Let's make it happen!
-
-<br/>
-
-<a href="https://github.com/Melroy25">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=00D4FF" />
-</a>
-<a href="https://www.linkedin.com/in/melroy25">
-  <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://www.instagram.com/melroy_almeida_">
-  <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
-<a href="mailto:melroyalmeida6@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-Say_Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Melroy25/Melroy25/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Melroy25/Melroy25/output/snake-light.svg" width="100%" alt="A snake eating my GitHub contributions" />
+</picture>
 
 <br/><br/>
-<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" />
-<!-- FINAL ANIMATED MESSAGE -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=750&height=45&lines=Keep+Creating.;Keep+Innovating.;Keep+Building.;The+Best+Version+Is+Still+Under+Development+%E2%9A%A1" />
 
-<br/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Melroy25&theme=dark" alt="GitHub stats" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Melroy25&theme=dark" alt="Repositories by language" />
+
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Melroy25&theme=dark" alt="Contributions over the past year" />
+
+<img width="49%" src="https://streak-stats.demolab.com?user=Melroy25&hide_border=true&background=151515&ring=79FF97&fire=FF4B4B&currStreakLabel=79FF97&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E&stroke=30363D" alt="Contribution streak" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Melroy25&theme=dark&utcOffset=5.5" alt="Commits by hour" />
+
+<br/><br/>
+
+<img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="84" alt="Pull Shark achievement" />
+<img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="84" alt="YOLO achievement" />
+
+<sub><b>Pull Shark</b> and <b>YOLO</b> unlocked. More to come.</sub>
 
 </div>
 
-<!-- ========================================================= -->
-<!--                  END OF PROFILE README                     -->
-<!-- ========================================================= -->
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<div align="center">
+
+### Got an interesting idea? Let's make it happen.
+
+I'm always excited to meet developers, exchange ideas and collaborate on interesting projects.
+
+<a href="https://melroyalmeida.vercel.app"><b>Portfolio</b></a> · <a href="https://www.linkedin.com/in/melroy25"><b>LinkedIn</b></a> · <a href="mailto:melroyalmeida6@gmail.com"><b>Email</b></a>
+
+</div>
